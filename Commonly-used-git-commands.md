@@ -34,6 +34,6 @@ git rm file # remove file
 
 gitx --all # visualize git tree, need install GitX app seperately
 
-# 注：参数 -am 与 -m 不同的是 -m 提交需要先 git add <文件> 加入stage，然后才能commit提交，
+# 注：commit 参数 -am 与 -m 不同的是 -m 提交需要先 git add <文件> 加入stage，然后才能commit提交，
 # 而 -am 相当于 add 与 commit 的组合，可以直接 commit，但是前提是被改动的文件已被 tracked
 ```
