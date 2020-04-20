@@ -1,9 +1,9 @@
 ```bash
-git clone git@github.com:moontreegy/scseq_data_formatting.git # get a local copy of an existing repository
+## Commonly used commands for add scripts for a dataset
 
 git pull # good habit to prepare start environment, sync with remote repository before start work
 
-git checkout -b issue1 # create a new branch issue123 and enter in (123 is the reference issue number)
+git checkout -b issue1 # create a new branch issue1 and enter in (1 is the reference issue number)
 
 git branch -av # look current branch
 
@@ -20,7 +20,7 @@ git push origin issue1 # upload local branch issue1 to remote repository
 
 git checkout master # 转移到 master 分支，不然不能删除 issue 分支
 
-git pull # 把 master 更新一下
+## Other commonly used commands
 
 git branch -d issue1 # remove local branch issue1, generally not hurry, can remove it several days later
 
@@ -33,6 +33,8 @@ git mv old_name new_name # rename file
 git rm file # remove file
 
 gitx --all # visualize git tree, need install GitX app seperately
+
+git clone git@github.com:moontreegy/scseq_data_formatting.git # get a local copy of an existing repository
 
 # 注：commit 参数 -am 与 -m 不同的是 -m 提交需要先 git add <文件> 加入stage，然后才能commit提交，
 # 而 -am 相当于 add 与 commit 的组合，可以直接 commit，但是前提是被改动的文件已被 tracked
