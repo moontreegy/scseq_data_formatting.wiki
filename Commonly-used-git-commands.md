@@ -12,7 +12,7 @@ git add . # add all the changed files to staging environment
 
 git status # take a look at the status of the files
 
-git commit -m 'add 31644425_Mouse_Adipose' # commit things
+git commit -m "add 31644425_Mouse_Adipose" # commit things
 
 git log # see commit just did
 
