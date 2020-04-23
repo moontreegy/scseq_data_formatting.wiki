@@ -15,8 +15,7 @@ count: number of cells for each cluster
 ```
 <img width="414" alt="Screen Shot 2020-04-23 at 4 52 46 PM" src="https://user-images.githubusercontent.com/520808/80148325-e2785100-8582-11ea-9422-906936fc0f8b.png">
 
-# Three types of plot (Left)
-# column needed to plot (Right)
+# Three types of plot (Left), column needed (Right)
 <img width="1792" alt="Screen Shot 2020-04-23 at 4 46 05 PM" src="https://user-images.githubusercontent.com/520808/80147850-228b0400-8582-11ea-9819-abacd469fcd5.png">
 
 <img width="1792" alt="Screen Shot 2020-04-23 at 4 48 22 PM" src="https://user-images.githubusercontent.com/520808/80147933-44848680-8582-11ea-8483-40842ff35e1c.png">
