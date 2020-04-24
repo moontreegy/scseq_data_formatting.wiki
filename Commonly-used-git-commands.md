@@ -1,6 +1,5 @@
-```bash
 ## Commonly used commands for add scripts for a dataset
-
+```bash
 git pull # good habit to prepare start environment, sync with remote repository before start work
 
 git checkout -b issue1 # create a new branch issue1 and enter in (1 is the reference issue number)
@@ -19,9 +18,9 @@ git log # see commit just did
 git push origin issue1 # upload local branch issue1 to remote repository
 
 git checkout master # 转移到 master 分支，不然不能删除 issue 分支
-
+```
 ## Other commonly used commands
-
+```bash
 git branch -d issue1 # remove local branch issue1, generally not hurry, can remove it several days later
 
 git checkout issueYYY # 转到 issueYYY
