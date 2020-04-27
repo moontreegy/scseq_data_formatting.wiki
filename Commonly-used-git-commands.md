@@ -31,8 +31,6 @@ git mv old_name new_name # rename file
 
 git rm file # remove file
 
-gitx --all # visualize git tree, need install GitX app seperately
-
 git clone git@github.com:moontreegy/scseq_data_formatting.git # get a local copy of an existing repository
 
 # 注：commit 参数 -am 与 -m 不同的是 -m 提交需要先 git add <文件> 加入stage，然后才能commit提交，
