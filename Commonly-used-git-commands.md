@@ -13,14 +13,14 @@ git status # take a look at the status of the files
 
 git commit -m "add 31644425_Mouse_Adipose" # commit things
 
-git log # see commit just did
-
 git push origin issue1 # upload local branch issue1 to remote repository
 
 git checkout master # 转移到 master 分支，不然不能删除 issue 分支
 ```
 ## Other commonly used commands
 ```bash
+git log # see commit just did
+
 git branch -d issue1 # remove local branch issue1, generally not hurry, can remove it several days later
 
 git checkout issueYYY # 转到 issueYYY
